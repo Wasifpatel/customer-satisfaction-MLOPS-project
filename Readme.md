@@ -3,7 +3,6 @@
 
 Welcome to the "End-to-End Customer Satisfaction MLOps Project" repository. This project leverages Machine Learning Operations (MLOps) principles to build, train, and deploy a model that predicts customer satisfaction.
 
-![Project Banner](https://path.to.banner.image)
 
 ## Table of Contents
 
@@ -66,4 +65,4 @@ This project is licensed under the MIT License. See the [LICENSE](./LICENSE) fil
 
 ---
 
-Developed by [MGJillaniMughal](https://github.com/MGJillaniMughal).
+Developed by [Wasif Patel](https://github.com/Wasifpatel).
